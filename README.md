@@ -1,11 +1,11 @@
-# Homebrew tap for MacAmp
+# Homebrew tap for RustyAmp
 
 ```sh
-brew install sepiidae/macamp/macamp
+brew install sepiidae/rustyamp/rustyamp
 ```
 
-That installs the `MacAmp.app` cask into `/Applications` and links the `macamp` command
-(used for the CLI and `macamp mcp`). Update with `brew upgrade --cask macamp`.
+That installs the `RustyAmp.app` cask into `/Applications` and links the `rustyamp` command
+(used for the CLI and `rustyamp mcp`). Update with `brew upgrade --cask rustyamp`.
 
-`Casks/macamp.rb` is written by the release workflow in
-[Sepiidae/macamp](https://github.com/Sepiidae/macamp) on every tagged release; don't edit it by hand.
+`Casks/rustyamp.rb` is written by the release workflow in
+[Sepiidae/rustyamp](https://github.com/Sepiidae/rustyamp) on every tagged release; don't edit it by hand.
