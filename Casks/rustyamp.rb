@@ -1,9 +1,9 @@
 cask "rustyamp" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.3.0"
-  sha256 arm:   "57d519666e5d54db3ae57efd7f07fe331a0012ebde28927da71805c439770278",
-         intel: "27ae837e6bc980bb643f4d7813df208ab91109299a56558c3c6237301b27755e"
+  version "0.4.0"
+  sha256 arm:   "7a59f8981d33fef08e0266f31eb0e03f31d80ebca315ee671ee781837c5ab0bb",
+         intel: "608d35f68df1eef74c554d4d70c217a5fcc539dfa63f7cee3fcb88042ff8b631"
 
   url "https://github.com/Sepiidae/rustyamp/releases/download/v#{version}/rustyamp-macos-#{arch}.dmg"
   name "RustyAmp"
